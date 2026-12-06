@@ -20,7 +20,6 @@ export default async function Blog() {
     orderBy: {
       createdAt: "desc",
     },
-    cacheStrategy: { ttl: 5 },
   });
 
   return (
