@@ -4,7 +4,6 @@
     "build": {
       "dependsOn": ["^build"],
       "env": [
-        "ACCELERATE_DATABASE_URL",
         "DIRECT_DATABASE_URL",
         "PORT",
         "AUTH0_SECRET",

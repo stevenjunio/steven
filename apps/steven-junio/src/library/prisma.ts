@@ -1,14 +1,14 @@
+import { PrismaPg } from "@prisma/adapter-pg";
 import { PrismaClient } from "@/generated/prisma/client";
-import { withAccelerate } from "@prisma/extension-accelerate";
 
 function createPrismaClient() {
-  const accelerateUrl = process.env.ACCELERATE_DATABASE_URL;
+  const connectionString = process.env.DIRECT_DATABASE_URL;
 
-  if (!accelerateUrl) {
-    throw new Error("ACCELERATE_DATABASE_URL is required for blog data access.");
+  if (!connectionString) {
+    throw new Error("DIRECT_DATABASE_URL is required for blog data access.");
   }
 
-  return new PrismaClient({ accelerateUrl }).$extends(withAccelerate());
+  return new PrismaClient({ adapter: new PrismaPg({ connectionString }) });
 }
 
 const globalForPrisma = globalThis as unknown as {
