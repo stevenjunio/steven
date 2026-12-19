@@ -36,6 +36,7 @@ export const projects = [
       "Play a free round without signing up. Then paste notes or choose a short PDF, pick the sections to practice and set a goal. Missed ideas come back in different formats, with the source beside each answer.",
     technologies: ["JavaScript", "PDF.js", "Web Workers", "Web Audio"],
     liveUrl: "https://recall-coast.steven-junio91.chatgpt.site/play",
+    liveLabel: "Play a free round",
     myRole: "Creator and developer",
     roleDescription:
       "I built the question generator and practice loop. It tracks each concept across rounds and changes how you practice it, from selecting a word to recalling it without hints.",

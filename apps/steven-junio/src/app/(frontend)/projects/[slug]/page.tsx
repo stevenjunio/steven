@@ -118,17 +118,30 @@ export default async function ProjectPage({ params }: Props) {
                 </Badge>
               ))}
             </Flex>
-            {liveUrl && (
-              <Link
-                href={liveUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+            {liveUrl && project.liveLabel ? (
+              <Button
+                asChild
+                size="3"
+                style={{ alignSelf: "start", minHeight: 44, cursor: "pointer" }}
               >
-                <Button style={{ cursor: "pointer" }}>
-                  <ExternalLink size={16} />
-                  Visit website
-                </Button>
-              </Link>
+                <a href={liveUrl}>
+                  <ExternalLink size={16} aria-hidden="true" />
+                  {project.liveLabel}
+                </a>
+              </Button>
+            ) : (
+              liveUrl && (
+                <Link
+                  href={liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <Button style={{ cursor: "pointer" }}>
+                    <ExternalLink size={16} />
+                    Visit website
+                  </Button>
+                </Link>
+              )
             )}
           </Flex>
         </Card>
