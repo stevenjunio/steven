@@ -27,6 +27,21 @@ export const projects = [
     startDate: new Date("March 2026"),
   },
   {
+    slug: "recall-coast",
+    title: "Recall Coast",
+    importance: 10,
+    image: "/images/recall-coast.png",
+    description: "Turn notes into a study game, ten questions at a time.",
+    longDescription:
+      "Play a free round without signing up. Then paste notes or choose a short PDF, pick the sections to practice and set a goal. Missed ideas come back in different formats, with the source beside each answer.",
+    technologies: ["JavaScript", "PDF.js", "Web Workers", "Web Audio"],
+    liveUrl: "https://recall-coast.steven-junio91.chatgpt.site/play",
+    myRole: "Creator and developer",
+    roleDescription:
+      "I built the question generator and practice loop. It tracks each concept across rounds and changes how you practice it, from selecting a word to recalling it without hints.",
+    startDate: new Date("2026-12-17T12:00:00Z"),
+  },
+  {
     slug: "invalid-thoughts",
     title: "In(valid) thoughts",
     importance: 9,
